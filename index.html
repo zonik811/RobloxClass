@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Curso intensivo de 10 días...">
+    <title>Blender para Roblox Studio - Curso de 10 Días | Crea tus Propios Assets 3D</title>
+    <link rel="stylesheet" href="css/stylos.css">
+    <link rel="stylesheet" href="css/carousel-fix.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Outfit:wght@400;600;700;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header Sticky -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="logo">
+                    <span class="logo-icon">🎮</span>
+                    <span class="logo-text">Blender<span class="highlight">Roblox</span></span>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+                    <li><a href="#beneficios" class="nav-link">Beneficios</a></li>
+                    <li><a href="#temario" class="nav-link">Temario</a></li>
+                    <li><a href="#precio" class="nav-link">Precio</a></li>
+                    <li><a href="#faq" class="nav-link">FAQ</a></li>
+                </ul>
+                <button class="cta-button" id="headerCTA">Inscríbete Ahora</button>
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-sales" id="inicio">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="hero-content-sales">
+                <div class="hero-badge">
+                    <span class="badge-icon">⚡</span>
+                    <span>Curso Intensivo de 10 Días</span>
+                </div>
+                <h1 class="hero-title-sales">
+                    Domina <span class="gradient-text">Blender</span> y crea<br>
+                    Assets Profesionales para<br>
+                    <span class="gradient-text">Roblox Studio</span>
+                </h1>
+                <p class="hero-subtitle-sales">
+                    Aprende el flujo completo: Modela en Blender, exporta e importa a Roblox,<br>
+                    personaliza con texturas y dale vida con scripts en Lua.<br>
+                    <strong>Todo en solo 10 días.</strong>
+                </p>
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <div class="stat-number-hero">10</div>
+                        <div class="stat-label-hero">Días de Curso</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="stat-number-hero">30+</div>
+                        <div class="stat-label-hero">Ejercicios Prácticos</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="stat-number-hero">100%</div>
+                        <div class="stat-label-hero">Hands-On</div>
+                    </div>
+                </div>
+                <div class="hero-cta-group">
+                    <button class="btn-hero btn-hero-primary" id="mainCTA">
+                        <span class="btn-text">Comenzar Ahora</span>
+                        <span class="btn-icon">→</span>
+                    </button>
+                    <button class="btn-hero btn-hero-secondary" id="previewCTA">
+                        <span class="btn-icon">▶</span>
+                        <span class="btn-text">Ver Temario Completo</span>
+                    </button>
+                </div>
+                <div class="trust-indicators">
+                    <span class="trust-item">✓ Certificado al finalizar</span>
+                    <span class="trust-item">✓ Acceso de por vida</span>
+                    <span class="trust-item">✓ Soporte continuo</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Beneficios Section -->
+    <section class="benefits" id="beneficios">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">¿Qué Aprenderás en Este Curso?</h2>
+                <p class="section-subtitle">Un viaje de 10 días desde cero hasta crear tu primer proyecto jugable</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">🎨</div>
+                    <h3 class="benefit-title">Modelado 3D en Blender</h3>
+                    <p class="benefit-description">
+                        Domina la interfaz, navegación y herramientas de modelado básico. Crea objetos low-poly
+                        optimizados para juegos.
+                    </p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">📦</div>
+                    <h3 class="benefit-title">Exportación e Importación</h3>
+                    <p class="benefit-description">
+                        Aprende a preparar, optimizar y exportar modelos desde Blender (.obj, .fbx) e importarlos
+                        correctamente en Roblox Studio.
+                    </p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🎭</div>
+                    <h3 class="benefit-title">Texturas y Materiales</h3>
+                    <p class="benefit-description">
+                        Personaliza tus modelos con colores, materiales y texturas directamente en Roblox Studio de
+                        forma profesional.
+                    </p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">⚙️</div>
+                    <h3 class="benefit-title">Física y Propiedades</h3>
+                    <p class="benefit-description">
+                        Configura propiedades físicas como colisiones, anclaje, densidad y reflectancia para
+                        comportamientos realistas.
+                    </p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">💻</div>
+                    <h3 class="benefit-title">Scripting con Lua</h3>
+                    <p class="benefit-description">
+                        Introducción a Lua: variables, funciones, eventos. Conecta scripts con tus modelos para crear
+                        interactividad.
+                    </p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🎮</div>
+                    <h3 class="benefit-title">Proyecto Final Jugable</h3>
+                    <p class="benefit-description">
+                        Integra todo lo aprendido en una mini-escena interactiva donde tus assets cobran vida con
+                        comportamientos programados.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Curriculum Section - Carousel -->
+    <section class="curriculum" id="temario">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Temario Completo del Curso</h2>
+                <p class="section-subtitle">10 días de aprendizaje estructurado y progresivo</p>
+            </div>
+            <div class="curriculum-carousel">
+                <div class="carousel-track" id="carouselTrack">
+                    <!-- Day cards will be generated by JavaScript -->
+                </div>
+                <div class="carousel-controls">
+                    <button class="carousel-btn carousel-prev" id="carouselPrev">
+                        <span>←</span>
+                    </button>
+                    <div class="carousel-indicators" id="carouselIndicators">
+                        <!-- Indicators generated by JS -->
+                    </div>
+                    <button class="carousel-btn carousel-next" id="carouselNext">
+                        <span>→</span>
+                    </button>
+                </div>
+                <div class="day-counter">
+                    <span class="current-day">Día <strong id="currentDayNumber">1</strong></span>
+                    <span class="total-days">de 10</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section - Parents -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Lo Que Dicen Los Padres</h2>
+                <p class="section-subtitle">Familias que han visto el progreso de sus hijos</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">
+                        "Mi hijo de 14 años siempre jugaba Roblox, pero ahora está CREANDO. En solo 10 días aprendió
+                        a modelar en Blender y ya hizo su primer obby interactivo. Como padre, ver esa transformación
+                        de consumidor a creador no tiene precio. ¡Totalmente recomendado!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👨‍👦</div>
+                        <div class="author-info">
+                            <div class="author-name">Roberto Méndez</div>
+                            <div class="author-title">Padre de Diego (14 años)</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">
+                        "Hicimos el curso juntas, mi hija y yo. Cada noche dedicábamos 1 hora y fue hermoso verla
+                        ganar confianza día a día. Ahora está diseñando sus propios personajes y escenarios.
+                        El curso es súper claro y los ejercicios son perfectos para principiantes."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👩‍👧</div>
+                        <div class="author-info">
+                            <div class="author-name">Laura Sánchez</div>
+                            <div class="author-title">Madre de Sofía (12 años)</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">
+                        "Como ingeniero, estaba buscando algo educativo para mi hijo que combinara creatividad y
+                        tecnología.
+                        Este curso superó mis expectativas. En 10 días aprendió Blender, exportación de modelos,
+                        y hasta programación básica en Lua. ¡Una inversión increíble en su educación!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👨‍💼</div>
+                        <div class="author-info">
+                            <div class="author-name">Carlos Ramírez</div>
+                            <div class="author-title">Padre de Mateo (13 años)</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="precio">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Invierte en Tu Futuro Creativo</h2>
+                <p class="section-subtitle">Acceso completo al curso con todos los beneficios incluidos</p>
+            </div>
+            <div class="pricing-card-wrapper">
+                <div class="pricing-card-featured">
+                    <div class="pricing-badge">🔥 Oferta de Lanzamiento</div>
+                    <h3 class="pricing-title">Curso Completo</h3>
+                    <div class="pricing-price">
+                        <span class="price-currency">$</span>
+                        <span class="price-amount">97</span>
+                        <span class="price-old">$197</span>
+                    </div>
+                    <p class="pricing-subtitle">Pago único - Acceso de por vida</p>
+                    <ul class="pricing-features">
+                        <li>✓ 10 días de contenido estructurado</li>
+                        <li>✓ 30+ ejercicios prácticos</li>
+                        <li>✓ Acceso ilimitado de por vida</li>
+                        <li>✓ Certificado de finalización</li>
+                        <li>✓ Recursos descargables (PDFs, videos)</li>
+                        <li>✓ Soporte por email</li>
+                        <li>✓ Actualizaciones gratuitas</li>
+                        <li>✓ Acceso a comunidad privada</li>
+                        <li>✓ Proyecto final evaluado</li>
+                        <li>✓ Garantía de 30 días</li>
+                    </ul>
+                    <button class="pricing-cta" id="pricingCTA">
+                        Inscribirme Ahora
+                        <span class="cta-arrow">→</span>
+                    </button>
+                    <div class="pricing-guarantee">
+                        <div class="guarantee-icon">🛡️</div>
+                        <div class="guarantee-text">
+                            <strong>Garantía de 30 días</strong><br>
+                            Si no estás satisfecho, te devolvemos tu dinero
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Preguntas Frecuentes</h2>
+                <p class="section-subtitle">Todo lo que necesitas saber antes de comenzar</p>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>¿Necesito experiencia previa en Blender o Roblox?</h3>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>No, este curso está diseñado para principiantes absolutos. Comenzamos desde la instalación de
+                            Blender y te guiamos paso a paso. Solo necesitas ganas de aprender y una computadora.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>¿Cuánto tiempo debo dedicar cada día?</h3>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Recomendamos entre 1-2 horas diarias para completar las lecciones y ejercicios. Sin embargo,
+                            tienes acceso de por vida, así que puedes avanzar a tu propio ritmo.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>¿Qué software necesito?</h3>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Necesitas Blender (gratuito) y Roblox Studio (gratuito). Ambos funcionan en Windows y Mac. Te
+                            guiaremos en la instalación el primer día del curso.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>¿Recibiré un certificado al finalizar?</h3>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sí, al completar el curso y el proyecto final, recibirás un certificado digital verificable
+                            que podrás compartir en tus redes sociales o portafolio profesional.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>¿Hay soporte si tengo dudas?</h3>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sí, incluimos soporte por email donde podrás hacer preguntas sobre el contenido. Además,
+                            tendrás acceso a una comunidad privada de estudiantes.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>¿Qué pasa si no puedo completar el curso en 10 días?</h3>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>No hay problema. Aunque el curso está estructurado para 10 días, tienes acceso ilimitado de
+                            por vida. Puedes tomarte el tiempo que necesites para completarlo.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="final-cta">
+        <div class="container">
+            <div class="final-cta-content">
+                <h2 class="final-cta-title">
+                    Comienza a Crear Tus Propios<br>
+                    <span class="gradient-text">Assets 3D Profesionales Hoy</span>
+                </h2>
+                <p class="final-cta-subtitle">
+                    Únete a cientos de estudiantes que ya están creando increíbles juegos en Roblox
+                </p>
+                <button class="btn-hero btn-hero-primary btn-large" id="finalCTA">
+                    <span class="btn-text">Inscríbete Ahora - Solo $97</span>
+                    <span class="btn-icon">→</span>
+                </button>
+                <p class="final-cta-note">
+                    🛡️ Garantía de devolución de 30 días • 🔒 Pago seguro • ⚡ Acceso inmediato
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-icon">🎮</span>
+                    <span class="logo-text">Blender<span class="highlight">Roblox</span></span>
+                </div>
+                <p class="footer-text">
+                    © 2025 Blender para Roblox Studio. Todos los derechos reservados.
+                </p>
+                <div class="footer-links">
+                    <a href="#" class="footer-link">Términos y Condiciones</a>
+                    <a href="#" class="footer-link">Política de Privacidad</a>
+                    <a href="#" class="footer-link">Contacto</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+</body>
+
+</html>
